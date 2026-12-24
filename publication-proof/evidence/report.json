@@ -1,0 +1,51 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "asset": "alpha",
+      "account": "fictional-team",
+      "platform": "sandbox",
+      "status": "VERIFIED_PUBLIC",
+      "rule": "PUB-LIVE",
+      "retry": false
+    },
+    {
+      "asset": "beta",
+      "account": "fictional-team",
+      "platform": "sandbox",
+      "status": "PENDING",
+      "rule": "PUB-DUP",
+      "retry": false
+    },
+    {
+      "asset": "gamma",
+      "account": "fictional-team",
+      "platform": "sandbox",
+      "status": "UNKNOWN",
+      "rule": "PUB-DUP",
+      "retry": false
+    },
+    {
+      "asset": "delta",
+      "account": "fictional-team",
+      "platform": "sandbox",
+      "status": "FAILED",
+      "rule": "PUB-RETRY",
+      "retryEligible": true,
+      "retry": false
+    }
+  ],
+  "counts": {
+    "VERIFIED_PUBLIC": 1,
+    "PENDING": 1,
+    "FAILED": 1,
+    "UNKNOWN": 1
+  },
+  "proof": {
+    "PUB-LIVE": "PUB-LIVE.cite.json",
+    "PUB-DUP": "PUB-DUP.cite.json",
+    "PUB-STALE": "PUB-STALE.cite.json",
+    "PUB-RETRY": "PUB-RETRY.cite.json",
+    "PUB-COUNT": "PUB-COUNT.cite.json"
+  }
+}
